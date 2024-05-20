@@ -66,22 +66,22 @@ JSON fields:
 | --- | --- |
 |int| `VescId` |
 |int| `ERPM` |
-|double| `Current` |
-|double| `DutyCycle` |
-|double| `AhUsed` |
-|double| `AhCharged` |
-|double| `WhUsed` |
-|double| `WhCharged` |
-|double| `TempFet` |
-|double| `TempMotor` |
-|double| `CurrentIn` |
-|double| `PidPos` |
-|double| `Tachometer` |
-|double| `VoltsIn` |
-|double| `ADC1` |
-|double| `ADC2` |
-|double| `ADC3` |
-|double| `PPM` |
+|float| `Current` |
+|float| `DutyCycle` |
+|float| `AhUsed` |
+|float| `AhCharged` |
+|float| `WhUsed` |
+|float| `WhCharged` |
+|float| `TempFet` |
+|float| `TempMotor` |
+|float| `CurrentIn` |
+|float| `PidPos` |
+|float| `Tachometer` |
+|float| `VoltsIn` |
+|float| `ADC1` |
+|float| `ADC2` |
+|float| `ADC3` |
+|float| `PPM` |
 |unsigned int64| `Timestamp` |
 
 Example JSON message: `{"ERPM":456,"VescId":123,"ADC1":12.199999809265137,"ADC2":13.300000190734864,"ADC3":14.399999618530274,"AhCharged":3.299999952316284,"AhUsed":2.200000047683716,"Current":6.28000020980835,"CurrentIn":8.800000190734864,"DutyCycle":1.100000023841858,"PPM":15.5,"PidPos":9.899999618530274,"Tachometer":10.0,"TempFet":6.599999904632568,"TempMotor":7.699999809265137,"VoltsIn":11.100000381469727,"WhCharged":5.5,"WhUsed":4.400000095367432,"Timestamp":1715879299971}`
